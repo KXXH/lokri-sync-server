@@ -1,0 +1,15 @@
+{
+  "$schema": "./node_modules/wrangler/config-schema.json",
+  "name": "lokri-sync-server",
+  "main": "src/index.ts",
+  "compatibility_date": "2026-12-14",
+  "compatibility_flags": ["nodejs_compat"],
+  "secrets": { "required": ["SYNC_USERNAME", "SYNC_PASSWORD"] },
+  "d1_databases": [{ "binding": "DB" }],
+  "ratelimits": [{
+    "name": "FAILED_AUTH",
+    "namespace_id": "754911",
+    "simple": { "limit": 20, "period": 60 }
+  }],
+  "observability": { "enabled": false, "traces": { "enabled": false } }
+}

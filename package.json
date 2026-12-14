@@ -1,0 +1,21 @@
+{
+  "name": "lokri-sync-server",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy",
+    "check": "wrangler types && tsc --noEmit",
+    "test": "node --test test/*.test.mjs",
+    "dry-run": "wrangler deploy --dry-run"
+  },
+  "devDependencies": {
+    "@types/node": "22.20.8",
+    "esbuild": "0.28.2",
+    "miniflare": "5.20261208.1",
+    "typescript": "5.9.3",
+    "wrangler": "4.173.1"
+  }
+}
